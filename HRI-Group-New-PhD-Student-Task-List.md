@@ -44,7 +44,7 @@ Contact your supervisor to organize a lab induction session for conducting Gener
 # Meeting rooms and amenities 
 The most important facility you will need is access to the meeting rooms. You can check this by opening your google calendar and at the bottom left corner, under “Other Calendars”, the list of meeting rooms (starting with 18 Alliance Ln… Pepper, Fetch, etc) will show up.
 
-![](https://github.com/LinghengMeng/MonashRoboticsWiki/blob/62332aa0fcfe0bd121ae02f947341381198951f8/images/meeting_rooms.PNG)
+![](https://github.com/MonashRobotics/MonashRoboticsWiki/blob/0432be478285294719d4465864488172ca520e82/images/hri_group_new_starter/meeting_rooms.PNG)
 
 Please contact your department (MAE or ECSE) admin  if you don’t have access to the rooms. Please specify in your email that you need access to the meeting rooms within the robotics lab.
 
