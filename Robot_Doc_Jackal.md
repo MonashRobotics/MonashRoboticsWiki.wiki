@@ -33,6 +33,6 @@ This page is for Jackal robots at Monash Robotics.
   * This problem is caused by a flat CMOS battery. To solve this just replace it with a new CR2032 3V Battery 
   * Any CR2032 3V Battery should work.
   * If you can not find a bios battery with a Molex 2 pin connector plug, use the old one with some tapes by following https://www.youtube.com/watch?v=oOhcHiSdhZo.
-
+  * <img src="https://github.com/MonashRobotics/MonashRoboticsWiki/blob/8f73f102e449a8c45eb78625c63e371f302c2c2b/images/jackal/Jackal_2_Bios_Battery_old.jpg" alt="old" width="300"/> => <img src="https://github.com/MonashRobotics/MonashRoboticsWiki/blob/8f73f102e449a8c45eb78625c63e371f302c2c2b/images/jackal/Jackal_2_Bios_Battery_new.jpg" alt="new" width="300"/>
 
 
