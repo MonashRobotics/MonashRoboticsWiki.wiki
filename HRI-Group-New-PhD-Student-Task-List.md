@@ -89,6 +89,7 @@ It’s normal to need help.
 * Computation:
   * Lab Cluster (documentary/tutorial/recorded training video): https://github.com/MonashRobotics/cluster-training (also check out the slack channel #computer-cluster)
   * University/Faculty level HPC: https://docs.massive.org.au/ (M3)
+  * Machine Learning eResearch Platform (MLeRP): https://docs.mlerp.cloud.edu.au/?ct=t(EMAIL_CAMPAIGN_12_16_2021_DecemberNewsletter_COPY_)&mc_cid=10e70b79c0&mc_eid=9fe3186728
   * National level HPC (Nectar) https://dashboard.rc.nectar.org.au/auth/login/?next=/ 
     * You probably should talk to our contact within the university from the cloud computing team @ eResearch, check out their page https://www.monash.edu/researchinfrastructure/eresearch/about/work-with-us 
 * Storage:
