@@ -1,20 +1,18 @@
-(This page is reproduced from the [Google Doc: HRI Group New PhD Student Task List](https://docs.google.com/document/d/1reQD9MWDWbssclev-51Yd9A_S1WqP7idNjY4dgdGV8Q/edit?usp=sharing) created and shared by Tina Wu.)
+(This page is modified from the [Google Doc: HRI Group New PhD Student Task List](https://docs.google.com/document/d/1reQD9MWDWbssclev-51Yd9A_S1WqP7idNjY4dgdGV8Q/edit?usp=sharing) created and shared by Tina Wu.)
 
 Welcome to the HRI Research Group! We are excited to have you join us in creating robots that work with people!
 
 # Join Slack
-
 Join us on Slack ([monashrobotics.slack.com](http://monashrobotics.slack.com/)) to get updates and connect to members of the community in real time. Contact your supervisor to request access.
 
-# Join wiki (The old wiki is down.)
+# Access Private Wiki
+Our private lab wiki is [MonashRobotics/MonashRobotics-GettingStartedNotes](https://github.com/MonashRobotics/MonashRobotics-GettingStartedNotes). To access this repository, you need to become a member of the `MonashRobotics` GitHub organisation. Ask your supervisor to add you as a member.
 
-Our lab wiki is https://hri-wiki.erc.monash.edu/index.php/Main_Page. You will find information on how to get started on the robots, as well as other information about the general tools and practices in the lab. Contact your supervisor to request access.
-
-Once you have access, go to our [People](https://hri-wiki.erc.monash.edu/index.php/People) page. Create a new entry in the appropriate section and add your information.
+Please be mindful that the private wiki contains restricted information (equipment configuration and licensing). Do not upload such information publicly.
 
 # Join Github/Bridges
 
-Github is a software development tool that helps you keep track of your code. You can get access to https://github.com/MonashRobotics or create your own repository. We also have an hri group specific github (https://github.com/hri-group). This repository is private therefore please contact Leimin, Pamela, Dana, Elahe or Michael in order to get access. Code that is potentially useful across multiple Monash Robotics research groups or more outward facing (e.g. courses) should go on the Monash Robotics GitHub. Code that is research-specific (e.g. your own project) can go to the hri group GitHub.
+Github is a software development tool that helps you keep track of your code. You can get access to https://github.com/MonashRobotics or create your own repository. We also have an hri group specific github (https://github.com/hri-group). These repositories are private; contact Leimin, Pamela, Dana, Elahe or Michael in order to get access.
 
 If you need computation resources for your project, you can find how to gain access to the cluster under the cluster-training repo on Monash Robotics GitHub ([here](https://github.com/MonashRobotics/cluster-training)). If you just need basic jupyter notebook service with a single GPU, then you can make your own account on http://130.194.136.75:31695/. Storage over the network can be requested and presented via SMB or NFS as preferred. It is also recommended that you join the appropriate slack channel (#compute-cluster) for maintenance notifications and issues.
 
@@ -36,10 +34,11 @@ We have our HRI Group weekly meeting on Thursdays 10-11:00 am. The meeting gathe
 There is also a weekly reading group on Wednesdays 11am-12pm. This reading group is a casual, fireside chat for attendees to discuss a paper. A speaker will bring a paper that they find interesting/confusing and present it, followed by a discussion session where we rip the paper apart. It’s a good way to learn state-of-the-art and paper critique. Meetings are currently held via [Zoom](https://monash.zoom.us/j/83304423391?pwd=MElGbDhOQXNxLzB3bXJmbzM3TGE1Zz09). Sign up to be a presenter on the [schedule doc](https://docs.google.com/spreadsheets/d/1pcntn8xWenYsqMpQaJbuYYemsjBcgakBO-xCiVliCBQ/edit#gid=63158820) and join the slack channel (#reading-group) for updates.
 
 # Get inducted
+The General lab area OHS training is required for you to gain access to the lab. Your supervisor should organise this asap. Most other facilities (Room G10, robots) require OHS training. If you need to use this equipment, your supervisor can help you find out who can deliver training for it.
 
-Contact your supervisor to organize a lab induction session for conducting General Lab Safety Training. Follow the instructions on the page [Administrative/OHS Safety Training](https://hri-wiki.erc.monash.edu/index.php/Administrative/OHS_Safety_Training) on the wiki to complete your induction. Once you have completed the induction, do the following: 
-* scan and upload a copy of the completed and signed forms to the [Shared Folder](https://drive.google.com/drive/folders/1K2Xp5cIFaw7BdGk6v_8Fww0quwwrfP_9?usp=sharing). Files names should start with [FirstName_LastName_IDNumber_] 
-* email your supervisor a copy of the signed induction form, and include in the email text your full name and ID number.
+Once you have completed an induction, you must scan it, rename the file to `FirstName_LastName_IDNumber`, and then email it to you supervisor. If they have not already signed it, then they will return it signed.
+
+Supervisors should find the latest OHS documents in the Shared Google Drive `Monash Robotics Lab (B36) OHS`. All completed and signed induction forms should be added to this drive (note: The Google Drive Shared Folder [OHS Safety Training Forms](https://drive.google.com/drive/folders/1K2Xp5cIFaw7BdGk6v_8Fww0quwwrfP_9?usp=sharing), owned by `eng-hrigroup@monash.edu`, should no longer be used.)
 
 # Meeting rooms and amenities 
 The most important facility you will need is access to the meeting rooms. You can check this by opening your google calendar and at the bottom left corner, under “Other Calendars”, the list of meeting rooms (starting with 18 Alliance Ln… Pepper, Fetch, etc) will show up.
